@@ -60,7 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: 
+ 
+MökkiWahti (Cottage Watchdog) API is an API for IoT devices, that are used to monitor and watch for remote places. An example could be a summer cottage that has an heatening system to prevent the cottage to freeze during a winter. Or a warehouse that is heated and has water pipes that must not freeze during a winter. It is also possible to use the data to save in energy bills as it's possible to log the temperature and humidity of the building. The API consists from sensors, measurements, locations and alerts as well as from a sensor configuration resourse (this could actually be its own API). Sensor configurations are parameters that are used inside the sensor, ex. measurement interval, communication interval to the API (does the sensor take multiple measurements and then sends them to the API in a single request) and the limit values for the alert when the sensor sends the data immediatly to the user.
+
+The API could exists as an part of a complete IoT ecosystem, that includes sensors that sends data to the API and requests new configurations from the configuration API. The API also provides access to the database to get the sensor data and possible alerts. The ecosystem could have an web-interface to view the data (measurements, locations, alerts) as well as a smartphone application. There could also be an external alert microservice that sends example an SMS message to the user/owner of the sensor if the alert limits are exceeded. And the alert microservice could use another API to actually send the SMS.
+
+We actually have an IoT sensor that is built at the Embedded Systems Project -course, and we would like to use it as a practical example to use the API. The sensor uses cellular LTE-M to send data to the internet (and thus to our API).
 
 ---
 
@@ -91,6 +97,12 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The API allows to add sensors and locations to the API, and link them together. Sensors generates measurements (data) that is linked to the location where the sensor is deployed. Each location can have alerts defined that if values from the sensors cross the limit it sends an alert to the user.
+
+Each sensor has a configuration resource, that defines the operation of the single sensor. 
+
+Resources the sensor uses should be different from the resources the client uses, as battery powered IoT sensors use different communication protocols to save energy and gain better battery life. A common protocol used in battery powered sensors is CoAP, that has much smaller overhead compared to the HTTP. So probably the resources the sensor uses should be CoAP to increase battery life and to decrease the data rate, as every kilobyte costs when using the cellular connectivity.
+
 ---
 
 ## API uses
@@ -107,9 +119,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
 
-
+One client (or a service, as the sensors aren't human driven) for the API could be the sensor that sends the data to the API. Another client could be example the web interface that allows the user to manage the sensors and see the data that is sent from sensors to the API.
 
 ## Related work
 <details>
@@ -129,7 +141,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2:
+
+https://smartcampus.oulu.fi/manage/api/docs/
+
+Oulu Smart Campus Manage API is an sensor API for IoT sensors. It claims to be a REST API, but id doesn't have the hypermedia linkage required in REST.
+
+The API allows add and manage devices (sensors) and users. It also provides an access to ApiKeys and AuditLog.
+
+One client that probably uses this API is https://smartcampus.oulu.fi/manage/
 
 ---
 
@@ -137,7 +157,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Project documentation|Risto Korhonen|2h| 
 |||| 
 |||| 
 |||| 
