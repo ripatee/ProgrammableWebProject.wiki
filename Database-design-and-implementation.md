@@ -77,6 +77,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
+### Database diagram
+![database_diagram](https://github.com/ripatee/ProgrammableWebProject/assets/56486102/169868a3-6844-49f7-b5f2-f4e4dad591e4)
+
+
 
 ### Location
 
@@ -127,8 +131,6 @@ SensorConfiguration table contains information about a single sensors configurat
 | treshold_max        | Float       |                                     | Maximum threshold      |                              |                            |
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
-
 ---
 
 ## Database implementation
@@ -168,7 +170,7 @@ SensorConfiguration table contains information about a single sensors configurat
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Update wiki|Risto Korhonen|2h| 
 |||| 
 |||| 
 |||| 
