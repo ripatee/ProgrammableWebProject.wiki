@@ -77,14 +77,55 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+
+### Location
+
+Location is a place where the sensors locate. One location can have multiple sensors.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|Integer||Primary key|Unique|| 
+|Name|String|Max lenght 64, not nullable|Name of the sensor||| 
+|Sensors|Sensor||Sensors that are deployed to the location||Links to sensor -table| 
+|Measurements|Measurement||Measurements that are from this location||Links to measurement -table|
+
+### Sensor
+
+Sensor is a table that contains infromation about the sensor that makes the measurements.
+
+| **Name**            | **Type**    | **Restrictions**                      | **Description**       | **Characteristics**          | **Links**                  |
+|:-------------------:|:-----------:|:-------------------------------------:|:----------------------:|:----------------------------:|:--------------------------:|
+| id                  | Integer     |                                     | Primary key           | Unique                       |                            |
+| name                | String(64)  | Not nullable, Unique                 | Name of the sensor     |                              |                            |
+| location_id         | Integer     |                                     | Foreign key to Location|                              | Links to Location table   |
+| Measurements        | Measurement |                                     | Measurements of sensor |                              | Links to Measurement table|
+| SensorConfiguration | SensorConfig|                                     | Configuration of sensor|                              | Links to SensorConfig table|
+
+### Measurement
+
+Measurement is a table that contains information from single measurement made by a sensor.
+
+| **Name**            | **Type**    | **Restrictions**                      | **Description**       | **Characteristics**          | **Links**                  |
+|:-------------------:|:-----------:|:-------------------------------------:|:----------------------:|:----------------------------:|:--------------------------:|
+| id                  | Integer     |                                     | Primary key           | Unique                       |                            |
+| sensor_id           | Integer     |                                     | Foreign key to Sensor  |                              | Links to Sensor table      |
+| temperature         | Float       | Not nullable                         | Temperature measurement|                              |                            |
+| humidity            | Float       | Not nullable                         | Humidity measurement   |                              |                            |
+| timestamp           | DateTime    | Not nullable                         | Time of measurement    |                              |                            |
+| location_id         | Integer     |                                     | Foreign key to Location|                              | Links to Location table    |
+
+### SensorConfiguration
+
+SensorConfiguration table contains information about a single sensors configuration.
+
+| **Name**            | **Type**    | **Restrictions**                      | **Description**       | **Characteristics**          | **Links**                  |
+|:-------------------:|:-----------:|:-------------------------------------:|:----------------------:|:----------------------------:|:--------------------------:|
+| id                  | Integer     |                                     | Primary key           | Unique                       |                            |
+| sensor_id           | Integer     |                                     | Foreign key to Sensor  |                              | Links to Sensor table      |
+| interval            | Integer     | Not nullable                         | Configuration interval |                              |                            |
+| treshold_min        | Float       |                                     | Minimum threshold      |                              |                            |
+| treshold_max        | Float       |                                     | Maximum threshold      |                              |                            |
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
