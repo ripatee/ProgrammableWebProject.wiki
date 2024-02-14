@@ -160,7 +160,7 @@ One client that probably uses this API is https://smartcampus.oulu.fi/manage/
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Project documentation|Risto Korhonen|2h| 
-|||| 
+|Wiki updating|Veli-Matti Veijola|1h| 
 |||| 
 |||| 
 |||| 
