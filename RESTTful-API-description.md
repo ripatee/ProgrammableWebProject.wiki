@@ -103,7 +103,7 @@ Each sensor has a configuration resource, that defines the operation of the sing
 
 Resources the sensor uses should be different from the resources the client uses, as battery powered IoT sensors use different communication protocols to save energy and gain better battery life. A common protocol used in battery powered sensors is CoAP, that has much smaller overhead compared to the HTTP. So probably the resources the sensor uses should be CoAP to increase battery life and to decrease the data rate, as every kilobyte costs when using the cellular connectivity.
 
-![concept_diagram](https://github.com/ripatee/ProgrammableWebProject/assets/56486102/ca3529e3-0882-40d1-a0d9-40fb9674048b)
+![Diagram PWP](https://github.com/ripatee/ProgrammableWebProject/assets/35996699/6decece1-303b-4a0a-93f9-931baeb9811b)
 
 ---
 
