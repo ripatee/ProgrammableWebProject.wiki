@@ -100,7 +100,7 @@ Sensor is a table that contains infromation about the sensor that makes the meas
 | **Name**            | **Type**    | **Restrictions**                      | **Description**       | **Characteristics**          | **Links**                  |
 |:-------------------:|:-----------:|:-------------------------------------:|:----------------------:|:----------------------------:|:--------------------------:|
 | id                  | Integer     |                                     | Primary key           | Unique                       |                            |
-| name                | String(64)  | Not nullable, Unique                 | Name of the sensor     |                              |                            |
+| name                | String(64)  | Not nullable         			      | Name of the sensor     |Unique                        |                            |
 | location_id         | Integer     |                                     | Foreign key to Location|                              | Links to Location table   |
 | Measurements        | Measurement |                                     | Measurements of sensor |                              | Links to Measurement table|
 | SensorConfiguration | SensorConfig|                                     | Configuration of sensor|                              | Links to SensorConfig table|
@@ -126,9 +126,9 @@ SensorConfiguration table contains information about a single sensors configurat
 |:-------------------:|:-----------:|:-------------------------------------:|:----------------------:|:----------------------------:|:--------------------------:|
 | id                  | Integer     |                                     | Primary key           | Unique                       |                            |
 | sensor_id           | Integer     |                                     | Foreign key to Sensor  |                              | Links to Sensor table      |
-| interval            | Integer     | Not nullable                         | Configuration interval |                              |                            |
-| treshold_min        | Float       |                                     | Minimum threshold      |                              |                            |
-| treshold_max        | Float       |                                     | Maximum threshold      |                              |                            |
+| interval            | Integer     | Not nullable                        | Time inverval when the sensor sends the data |        |                            |
+| treshold_min        | Float       |                                     | Minimum threshold for alert |                              |                            |
+| treshold_max        | Float       |                                     | Maximum threshold for alert |                            |                            |
 
 
 ---
