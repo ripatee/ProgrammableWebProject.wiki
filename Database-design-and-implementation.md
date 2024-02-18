@@ -171,7 +171,7 @@ SensorConfiguration table contains information about a single sensors configurat
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Update wiki|Risto Korhonen|2h| 
-|||| 
+|Implement initial draft of DB code|Jeremias Körkkö|2h| 
 |||| 
 |||| 
 |||| 
