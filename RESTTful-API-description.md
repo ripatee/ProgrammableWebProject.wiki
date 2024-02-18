@@ -161,6 +161,6 @@ One client that probably uses this API is https://smartcampus.oulu.fi/manage/
 |:------: |:----------:|:----------------:|
 |Project documentation|Risto Korhonen|2h| 
 |Wiki documentation|Veli-Matti Veijola|1h| 
-|||| 
+|Wiki documentation + graph draft|Jeremias Körkkö|90min| 
 |||| 
 |||| 
