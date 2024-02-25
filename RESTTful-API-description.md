@@ -125,6 +125,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 One client (or a service, as the sensors aren't human driven) for the API could be the sensor that sends the data to the API. Another client could be example the web interface that allows the user to manage the sensors and see the data that is sent from sensors to the API.
 
+Each sensor acts as a client. They are responsible for collecting data from their surroundings and sending them periodically to be saved in the database. The sensor sends HTTP requests to Web API endpoints designed for receiving and saving data. Upon receiving a request the API handles the request and if all is well the data point is saved to the database.
+
+Data alerting is a piece of software acting as a service. TODO here.......
+
 ## Related work
 <details>
 <summary>
@@ -145,13 +149,16 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2:
 
+### Smartcampus
 https://smartcampus.oulu.fi/manage/api/docs/
 
-Oulu Smart Campus Manage API is an sensor API for IoT sensors. It claims to be a REST API, but id doesn't have the hypermedia linkage required in REST.
+Smartcampus is an Internet of Things (IoT) network collecting data around the University of Oulu campus and Botanical Garden. It aims to generate large set of data consisting of eg. temperature, noise humidity and motion sensors' data that can be used for research, cost-efficiency planning, air quality monitoring, space monitoring and much more. All of this free of charge and available for all.
 
-The API allows add and manage devices (sensors) and users. It also provides an access to ApiKeys and AuditLog.
+Oulu Smart Campus Manage API is a sensor API for IoT sensors. The API allows add and manage devices (sensors) and users. It also provides access to ApiKeys and AuditLog. It claims to be a REST API, but it doesn't have the hypermedia linkage required in REST. 
+Not all ROA principles are respected, PUT and DELETE -requests are done by manipulating POST -requests under their resource. 
 
-One client that probably uses this API is https://smartcampus.oulu.fi/manage/
+
+One client that probably uses this API is https://smartcampus.oulu.fi/manage/. This client is being called the "home" page of the Smartcampus related items and allows easy access for several other functionalities provided by it, including sensor map, data visualization dashboard, API documentation and link to the full collected data.
 
 ---
 
