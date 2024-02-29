@@ -61,7 +61,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Location collection   |/api/locations/ | Get all locations, add new location | GET, POST |             |
 |Location item         |/api/locations/\<location\>/ | Get, modify and delete individual sensor by id | GET, PUT, DELETE | |
 |Measurement collection|/api/sensors/\<sensor\>/measurements/ | Get all measurements from single sensor, add new measurements. Filter measurements with optional query | GET, POST||
-|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location, add new measurement. Filter measurements with optional query | GET, POST || 
+|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location. Filter measurements with optional query | GET || 
 |Measurement item      |/api/measurements/\<measurement\>/ | Get, modify and delete individual sensor by id  |GET, PUT, DELETE | |
 
 
