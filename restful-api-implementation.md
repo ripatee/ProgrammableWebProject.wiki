@@ -56,14 +56,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Sensors collection    |/api/sensors/ | Get all sensors, add new sensor  | GET, POST |             |
-|Sensor item           |/api/sensors/\<sensor\>/ | Get, modify and delete individual sensor by id. SensorConfiguration is managed through this resource | GET, PUT, DELETE | |
-|Location collection   |/api/locations/ | Get all locations, add new location | GET, POST |             |
-|Location item         |/api/locations/\<location\>/ | Get, modify and delete individual sensor by id | GET, PUT, DELETE | |
-|Measurement collection|/api/sensors/\<sensor\>/measurements/ | Get all measurements from single sensor, add new measurements. Filter measurements with optional query | GET, POST||
-|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location. Filter measurements with optional query | GET || 
-|Measurement item      |/api/measurements/\<measurement\>/ | Get, modify and delete individual sensor by id  |GET, PUT, DELETE | |
-
+|Sensors collection    |/api/sensors/ | Get all sensors, add new sensor  | GET, POST |    X         |
+|Sensor item           |/api/sensors/\<sensor\>/ | Get, modify and delete individual sensor by id. SensorConfiguration is managed through this resource | GET, PUT, DELETE | X |
+|Location collection   |/api/locations/ | Get all locations, add new location | GET, POST |    X         |
+|Location item         |/api/locations/\<location\>/ | Get, modify and delete individual sensor by id | GET, PUT, DELETE | X |
+|Measurement collection|/api/sensors/\<sensor\>/measurements/ | Get all measurements from single sensor, add new measurements. Filter measurements with optional query | GET, POST | X |
+|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location. Filter measurements with optional query | GET | x | 
+|Measurement item      |/api/measurements/\<measurement\>/ | Get, modify and delete individual sensor by id  |GET, PUT, DELETE | X |
+|LocationSensorLinker  |/api/locations/\<location>\/link/sensors/\<sensor\>/ | Links sensor to a location | PUT, DELETE | X |
 
 
 ---
