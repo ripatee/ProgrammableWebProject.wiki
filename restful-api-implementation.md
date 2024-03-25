@@ -158,7 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+All resources has been addressed similiary and have uniform interface. All resources have the same structure (example collections are adressed /api/NAME_OF_RESOURCE/ and individual items /api/NAME_OF_RESOURCE/ITEM/). 
 
 ---
 
@@ -187,7 +187,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+All resources use URL converters. 
 
 ---
 
@@ -204,7 +204,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+All JSON schemas have been validated. 
 
 ---
 
@@ -221,7 +221,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Not implemented.
 
 ---
 
@@ -238,14 +238,14 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Not implemented.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| API implementation | Risto Korhonen | 30h | 
 |||| 
 |||| 
 |||| 
