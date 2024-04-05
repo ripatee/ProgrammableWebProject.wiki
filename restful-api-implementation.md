@@ -44,7 +44,7 @@ You can get a maximum of 20 points after completing this section. More detailed 
 </summary>
 
 <bloquote>
-A list of all resourcess. Each resource should include its URL, a short description and supported methods. You should mark also which is the name of the class implementing the resource (if you have implemented such resource) Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the <a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum requirements section</a> from the Project work assignment. 
+A list of all resourcess. Each resource should include its URL, a short description and supported methods. You should mark also which is the name of the class implementing the resource (if you have implemented such resource) Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the <a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum requirements section</a> from the Project work assignment.
 
 </bloquote>
 
@@ -61,7 +61,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Location collection   |/api/locations/ | Get all locations, add new location | GET, POST |    X         |
 |Location item         |/api/locations/\<location\>/ | Get, modify and delete individual sensor by id | GET, PUT, DELETE | X |
 |Measurement collection|/api/sensors/\<sensor\>/measurements/ | Get all measurements from single sensor, add new measurements. Filter measurements with optional query | GET, POST | X |
-|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location. Filter measurements with optional query | GET | x | 
+|Measurement collection|/api/locations/\<location\>/measurements/ | Get all measurements from single location. Filter measurements with optional query | GET | x |
 |Measurement item      |/api/measurements/\<measurement\>/ | Get, modify and delete individual sensor by id  |GET, PUT, DELETE | X |
 |LocationSensorLinker  |/api/locations/\<location>\/link/sensors/\<sensor\>/ | Links sensor to a location | PUT, DELETE | X |
 
@@ -93,7 +93,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </ol>
 <em>Do not forget to include in the <a href="doc/README.md">README.md</a> file which is the path to access to your application remotely.</em>
 
-<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail). 
+<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail).
 &nbsp;<strong>In addition should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources. Always provide a link to the original source. This includes links to the course material.</strong>
 </bloquote>
 
@@ -158,7 +158,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-All resources has been addressed similiary and have uniform interface. All resources have the same structure (example collections are adressed /api/NAME_OF_RESOURCE/ and individual items /api/NAME_OF_RESOURCE/ITEM/). 
+All resources has been addressed similiary and have uniform interface. All resources use the same URL structure (example collections are adressed "/api/NAME_OF_RESOURCE/" and individual items "/api/NAME_OF_RESOURCE/ITEM/"). Example sensors collection resource is "/api/sensors/" and individual "test-sensor1" item is "/api/sensors/test-sensor1/". Each resource uses a representional HTTP methods to get or modify the API data, as example GET method to "/api/sensors/ returns all sensors and GET method to /api/sensors/test-sensor1/ returns the individual item. The only bigger difference is in the Measurement Collection resource, as it can be accessed from /api/locations/LOCATION_ITEM/measurements/ and /api/sensors/SENSOR_ITEM/measurements/ URLs. The collection can be GET from both URLs but it's possible to POST new measurements only from sensors url, as the measurements come from a sensor and sensor and locations are linked together.
+
+API is designed that each HTTP method makes actions that the method represents. For example deleting items in API are done sending DELETE requests and not sending a POST request with command that tells the API to delete the item. GET methods will always return the item(s) the URL points, and POST methods always adds new items to the database. In the LocationSensorLinker resource we decided to use PUT method as the PUT method is idempotent, as we doesn't want to make changes if the sensor and location are already linked togeter (whereas using POST method should always make a new link). Modifying existent items are done using PUT methods to the item resources.
+
+The API is stateless, as it processes the requests independendly from the previous requests, and the API doesn't save the request itself (only the data from the request). This ensures that the API will always return the same response to the same request and thus is following the RESTful principle.
+
 
 ---
 
@@ -187,7 +192,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-All resources use URL converters. 
+All resources use URL converters.
 
 ---
 
@@ -198,13 +203,13 @@ All resources use URL converters.
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
 </summary>
 <bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
+Write a short description of your JSON schemas, including key decision making for choosing how to validate each field.
 </bloquote>
 </details>
 
 ---
 
-All JSON schemas have been validated. 
+All JSON schemas have been validated.
 
 ---
 
@@ -245,9 +250,9 @@ Not implemented.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| API implementation | Risto Korhonen | 30h | 
-|||| 
-|||| 
-|||| 
+| API implementation | Risto Korhonen | 30h |
+||||
+||||
+||||
 
 
