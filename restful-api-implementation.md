@@ -192,7 +192,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-All resources use URL converters.
+All resources use URL converters. We decided to use URL converters as in our API the resources are always unique: each sensor, location and measurements are uniqe. It's not possible to have a situation that another resource would determine the another resource (as there was an example in the lecture materials with /PET_OWNER/pets/PET_NAME/). Using URL converters simplifies the code as the resource item is already a python object and we doesn't need to querry it in the resource class.
 
 ---
 
@@ -209,7 +209,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-All JSON schemas have been validated.
+All JSON schemas have been validated. We decided to validate all schemas, as it makes the API implementation easier as we can guarantee that the data that comes from the user is already valid. It's also better to the user as the user will get the BadRequest as response if the JSON isn't correct.
 
 ---
 
