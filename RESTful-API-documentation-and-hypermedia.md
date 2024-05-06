@@ -74,7 +74,7 @@ Include a state diagram of your application, with all the application states. Ea
 </summary>
 
 <bloquote>
-<p>Use any of the tools presented in Exercise 3 to document the API. 
+<p>Use any of the tools presented in Exercise 3 to document the API.
 
 For all resources you must cover:
 <ul>
@@ -84,7 +84,7 @@ For all resources you must cover:
 <li>The format of the HTTP request body (just for PUT/POST), providing a clear example. If necessary, comment the example.</li>
 <li>The format of the HTTP response body, providing a clear example. If necessary, comment the example.</li>
 <li>The error conditions, status code and format of the error response, providing a clear example.</li>
-<li><em>If you are using an hypermedia type you must provide the profile utilized, including:</em> 
+<li><em>If you are using an hypermedia type you must provide the profile utilized, including:</em>
 <ul>
 <li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
 <li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
@@ -98,7 +98,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>(https://github.com/ripatee/ProgrammableWebProject/blob/main/doc.yaml)</em>
+:pencil2: <em>https://github.com/ripatee/ProgrammableWebProject/blob/main/mokkiwahti/doc/mokkiwahti.yaml</em>
 
 
 ---
@@ -125,7 +125,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
