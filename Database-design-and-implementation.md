@@ -172,6 +172,6 @@ SensorConfiguration table contains information about a single sensors configurat
 |:------: |:----------:|:----------------:|
 |Update wiki|Risto Korhonen|2h| 
 |Initial draft of DB code|Jeremias Körkkö|3h| 
-|||| 
+|Update wiki|Veli-Matti Veijola|0,4h| 
 |||| 
 |||| 
