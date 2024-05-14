@@ -158,11 +158,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-All resources has been addressed similiary and have uniform interface. All resources use the same URL structure (example collections are adressed "/api/NAME_OF_RESOURCE/" and individual items "/api/NAME_OF_RESOURCE/ITEM/"). Example sensors collection resource is "/api/sensors/" and individual "test-sensor1" item is "/api/sensors/test-sensor1/". Each resource uses a representional HTTP methods to get or modify the API data, as example GET method to "/api/sensors/ returns all sensors and GET method to /api/sensors/test-sensor1/ returns the individual item. The only bigger difference is in the Measurement Collection resource, as it can be accessed from /api/locations/LOCATION_ITEM/measurements/ and /api/sensors/SENSOR_ITEM/measurements/ URLs. The collection can be GET from both URLs but it's possible to POST new measurements only from sensors url, as the measurements come from a sensor and sensor and locations are linked together.
+All resources has been addressed similarly and have uniform interface. All resources use the same URL structure (example collections are adressed `/api/NAME_OF_RESOURCE/` and individual items `/api/NAME_OF_RESOURCE/ITEM/`). Example sensors collection resource is `/api/sensors/` and individual "test-sensor1" item is `/api/sensors/test-sensor1/`. Each resource uses a representational HTTP methods to get or modify the API data, as example GET method to `/api/sensors/` returns all sensors and GET method to `/api/sensors/test-sensor1/` returns the individual item. The only bigger difference is in the "Measurement Collection" resource, as it can be accessed from `/api/locations/LOCATION_ITEM/measurements/` and `/api/sensors/SENSOR_ITEM/measurements/` URLs. The collection can be GET from both URLs but it's possible to POST new measurements only from sensors url, as the measurements come from a sensor and sensor and locations are linked together.
 
-API is designed that each HTTP method makes actions that the method represents. For example deleting items in API are done sending DELETE requests and not sending a POST request with command that tells the API to delete the item. GET methods will always return the item(s) the URL points, and POST methods always adds new items to the database. In the LocationSensorLinker resource we decided to use PUT method as the PUT method is idempotent, as we doesn't want to make changes if the sensor and location are already linked togeter (whereas using POST method should always make a new link). Modifying existent items are done using PUT methods to the item resources.
+API is designed that each HTTP method makes actions that the method represents. For example deleting items in API are done sending DELETE requests and not sending a POST request with command that tells the API to delete the item. GET methods will always return the item(s) the URL points, and POST methods always adds new items to the database. In the **LocationSensorLinker** resource we decided to use PUT method as the PUT method is idempotent, as we doesn't want to make changes if the sensor and location are already linked together (whereas using POST method should always make a new link). Modifying existent items are done using PUT methods to the item resources.
 
-The API is stateless, as it processes the requests independendly from the previous requests, and the API doesn't save the request itself (only the data from the request). This ensures that the API will always return the same response to the same request and thus is following the RESTful principle.
+The API is stateless, as it processes the requests independently from the previous requests, and the API doesn't save the request itself (only the data from the request). This ensures that the API will always return the same response to the same request and thus is following the RESTful principle.
 
 
 ---
@@ -192,7 +192,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-All resources use URL converters. We decided to use URL converters as in our API the resources are always unique: each sensor, location and measurements are uniqe. It's not possible to have a situation that another resource would determine the another resource (as there was an example in the lecture materials with /PET_OWNER/pets/PET_NAME/). Using URL converters simplifies the code as the resource item is already a python object and we doesn't need to querry it in the resource class.
+All resources use URL converters. We decided to use URL converters as in our API the resources are always unique: each sensor, location and measurements are unique. It's not possible to have a situation that another resource would determine the another resource (as there was an example in the lecture materials with `/PET_OWNER/pets/PET_NAME/`). Using URL converters simplifies the code as the resource item is already a python object and we don't need to query it in the resource class.
 
 ---
 
@@ -252,7 +252,7 @@ Not implemented.
 |:------: |:----------:|:----------------:|
 | API implementation | Risto Korhonen | 30h |
 | DB and resource tests implementation + Fixing mistakes found in testing | Jeremias Körkkö | 28h |
-||||
+| Minor wiki additions + readability | Veli-Matti Veijola | 0,4h |
 ||||
 
 
