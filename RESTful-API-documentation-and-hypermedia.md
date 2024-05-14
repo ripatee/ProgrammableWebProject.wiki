@@ -129,6 +129,6 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Add flasgger functionality and state diagram | Risto Korhonen | 6h |
-||||
+| DB Testing + documentation | Veli-Matti Veijola | 4h |
 ||||
 ||||
