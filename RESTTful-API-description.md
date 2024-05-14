@@ -122,9 +122,7 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2: 
-## original
-One client (or a service, as the sensors aren't human driven) for the API could be the sensor that sends the data to the API. Another client could be example the web interface that allows the user to manage the sensors and see the data that is sent from sensors to the API.
-## modified by jeremias
+
 Each sensor acts as a client. They are responsible for collecting data from their surroundings and sending them periodically to be saved in the database. The sensor sends HTTP POST requests to Web API endpoints designed for receiving and saving data. Upon receiving a request the API handles the request and if all is well the data point is saved to the database.
 
 Data Alerting is a piece of software acting as a service. When API receives a good new measurement data point from a sensor, it gets the sensor configuration corresponding to the sensor and sends them both to the Data Alert -analysis service using POST. Service receives the values and sees if there have been breaches in the set limits. If no, then no action is taken, if yes the Service sends an alarm to the user via preferred method(SMS, notification, email).
