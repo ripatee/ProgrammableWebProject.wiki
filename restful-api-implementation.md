@@ -252,7 +252,7 @@ Not implemented.
 |:------: |:----------:|:----------------:|
 | API implementation | Risto Korhonen | 30h |
 | DB and resource tests implementation + Fixing mistakes found in testing | Jeremias Körkkö | 28h |
-| Minor wiki additions + readability + DB testing| Veli-Matti Veijola | 8,4h |
+| DB testing + Minor wiki additions + readability | Veli-Matti Veijola | 8,4h |
 ||||
 
 
