@@ -168,6 +168,6 @@ One client that probably uses this API is https://smartcampus.oulu.fi/manage/. T
 |:------: |:----------:|:----------------:|
 |Project documentation|Risto Korhonen|2h| 
 |Wiki documentation|Veli-Matti Veijola|1h| 
-|Wiki documentation fix + graph draft|Jeremias Körkkö|3h| 
+|Wiki documentation fix + graph draft + fixes afterwards|Jeremias Körkkö|4h| 
 |||| 
 |||| 
