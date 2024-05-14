@@ -62,7 +62,10 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+
+![state_diagram](https://github.com/ripatee/ProgrammableWebProject/assets/56486102/8f2363f5-271c-416f-92a2-c05d6cf550f5)
+
+The state diagram isn't complete, as it would require some more link relations to be really usable. Ex. SensorItem should have a link relation to MeasurementCollection that could fetch the measurements done by the sensor. Same with location etc.
 
 ---
 
