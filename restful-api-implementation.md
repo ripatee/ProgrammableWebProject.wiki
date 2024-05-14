@@ -251,7 +251,7 @@ Not implemented.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | API implementation | Risto Korhonen | 30h |
-||||
+| DB and resource tests implementation + Fixing mistakes found in testing | Jeremias Körkkö | 28h |
 ||||
 ||||
 
