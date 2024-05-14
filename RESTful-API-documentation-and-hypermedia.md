@@ -125,7 +125,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
+| Add flasgger functionality | Risto Korhonen | 5h |
 ||||
 ||||
 ||||
