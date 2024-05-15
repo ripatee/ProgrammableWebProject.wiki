@@ -130,5 +130,5 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |:------: |:----------:|:----------------:|
 | Add flasgger functionality and state diagram | Risto Korhonen | 6h |
 | DB Testing + documentation | Veli-Matti Veijola | 4h |
-||||
+| API documentation | Aarni Ylitalo | 8h |
 ||||
